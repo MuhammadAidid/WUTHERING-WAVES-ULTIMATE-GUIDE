@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <div class="box">
+      <h2>Login</h2>
+      <form action="login.php" method="POST">
+        <input type="email" name="email" placeholder="Email" required>
+        
+        <div class="password-field">
+          <input type="password" name="password" id="Yourpassword" placeholder="Create password" required>
+          <span onclick="togglePassword('signupPassword')">👁️</span>
+        </div>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
